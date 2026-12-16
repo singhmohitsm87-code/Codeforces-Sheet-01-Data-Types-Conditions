@@ -1,2 +1,70 @@
-# Codeforces-Sheet-01-Data-Types-Conditions
-C++20 solutions to Codeforces Sheet 1 – Data Types &amp; Conditions. Documenting my competitive programming and problem-solving journey.
+# 🚀 Codeforces Sheet 01 – Data Types & Conditions
+
+A collection of my C++20 solutions to beginner-level programming problems from Codeforces, focused on **Data Types, Basic Operations, and Conditional Statements**.
+
+This repository is part of my **Codeforces DSA Journey**, where I am strengthening my programming fundamentals, logical reasoning, and competitive problem-solving skills.
+
+## 📚 Topics Covered
+
+- Data Types and Variables
+- Input and Output Operations
+- Arithmetic Operators
+- Relational and Logical Operators
+- Conditional Statements (`if`, `else if`, `else`)
+- Basic Mathematical Problems
+- Type Conversion and Output Formatting
+
+## 💻 Tech Stack
+
+| Tool | Technology |
+|---|---|
+| Programming Language | C++20 |
+| Compiler | GCC 13 |
+| Practice Platform | Codeforces |
+| IDE | Visual Studio Code |
+
+## 📂 Repository Structure
+
+```text
+Codeforces-Sheet-01/
+│
+├── Problem-01.cpp
+├── Problem-02.cpp
+├── Problem-03.cpp
+├── Problem-04.cpp
+├── Problem-05.cpp
+│
+└── README.md
+```
+
+*Solutions will be added progressively as part of my regular practice.*
+
+## 📊 Learning Objectives
+
+- Develop a strong foundation in C++ programming.
+- Improve logical and analytical thinking.
+- Learn to approach programming problems systematically.
+- Write clean, readable, and efficient code.
+- Build consistency in competitive programming.
+
+## 📈 Practice Progress
+
+| Milestone | Status |
+|---|---|
+| Complete original Sheet 01 | ✅ Completed |
+| Upload first 5 solutions | ✅ Completed |
+| Upload remaining solutions | ⏳ Pending |
+
+## 🎯 Long-Term Goal
+
+To strengthen my Data Structures and Algorithms fundamentals, improve my Codeforces rating, and work towards achieving **Specialist (1400+)**.
+
+---
+
+**Author:** Mohit Singh
+
+**Language:** C++20
+
+**Platform:** Codeforces
+
+*Learn. Practice. Analyze. Improve.* 🚀
