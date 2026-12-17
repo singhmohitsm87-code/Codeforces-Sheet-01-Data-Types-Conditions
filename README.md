@@ -28,11 +28,16 @@ This repository is part of my **Codeforces DSA Journey**, where I am strengtheni
 ```text
 Codeforces-Sheet-01/
 │
-├── Problem-01.cpp
-├── Problem-02.cpp
-├── Problem-03.cpp
-├── Problem-04.cpp
-├── Problem-05.cpp
+├── Problem_a.cpp
+├── Problem_b.cpp
+├── Problem_c.cpp
+├── Problem_d.cpp
+├── Problem_e.cpp
+├── Problem_f.cpp
+├── Problem_g.cpp
+├── Problem_i.cpp
+├── Problem_j.cpp
+├── Problem_k.cpp
 │
 └── README.md
 ```
@@ -52,7 +57,7 @@ Codeforces-Sheet-01/
 | Milestone | Status |
 |---|---|
 | Complete original Sheet 01 | ✅ Completed |
-| Upload first 5 solutions | ✅ Completed |
+| Upload first 10 solutions | ✅ Completed |
 | Upload remaining solutions | ⏳ Pending |
 
 ## 🎯 Long-Term Goal
