@@ -35,9 +35,14 @@ Codeforces-Sheet-01/
 ├── Problem_e.cpp
 ├── Problem_f.cpp
 ├── Problem_g.cpp
+├── Problem_h.cpp
 ├── Problem_i.cpp
 ├── Problem_j.cpp
 ├── Problem_k.cpp
+├── Problem_l.cpp
+├── Problem_m.cpp
+├── Problem_n.cpp
+├── Problem_o.cpp
 │
 └── README.md
 ```
@@ -57,7 +62,7 @@ Codeforces-Sheet-01/
 | Milestone | Status |
 |---|---|
 | Complete original Sheet 01 | ✅ Completed |
-| Upload first 10 solutions | ✅ Completed |
+| Upload first 15 solutions | ✅ Completed |
 | Upload remaining solutions | ⏳ Pending |
 
 ## 🎯 Long-Term Goal
@@ -66,7 +71,7 @@ To strengthen my Data Structures and Algorithms fundamentals, improve my Codefor
 
 ---
 
-**Author:** Mohit Singh
+**Author:** Mohit Singh lodhi
 
 **Language:** C++20
 
