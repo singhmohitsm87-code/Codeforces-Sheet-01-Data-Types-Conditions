@@ -43,6 +43,11 @@ Codeforces-Sheet-01/
 ├── Problem_m.cpp
 ├── Problem_n.cpp
 ├── Problem_o.cpp
+├── Problem_p.cpp
+├── Problem_q.cpp
+├── Problem_r.cpp
+├── Problem_s.cpp
+├── Problem_t.cpp
 │
 └── README.md
 ```
@@ -62,7 +67,7 @@ Codeforces-Sheet-01/
 | Milestone | Status |
 |---|---|
 | Complete original Sheet 01 | ✅ Completed |
-| Upload first 15 solutions | ✅ Completed |
+| Upload first 20 solutions | ✅ Completed |
 | Upload remaining solutions | ⏳ Pending |
 
 ## 🎯 Long-Term Goal
