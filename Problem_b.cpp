@@ -6,6 +6,7 @@ int main() {
     char ch;
     float f;
     double d;
+    
     cin>>n>>l>>ch>>f>>d;
     cout<<n<<endl;
     cout<<l<<endl;
