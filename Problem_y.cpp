@@ -15,4 +15,4 @@ int main() {
     cout << setw(2) << setfill('0') << result << endl;
 
     return 0;
-}
+} 
