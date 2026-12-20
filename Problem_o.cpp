@@ -4,6 +4,7 @@ int main() {
     long long a,b;
     char n;
     cin>>a>>n>>b;
+    
     if (n =='+')
     {
        cout<< a + b <<endl; 
