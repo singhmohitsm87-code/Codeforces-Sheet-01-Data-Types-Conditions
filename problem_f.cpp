@@ -7,4 +7,4 @@ int main() {
     cout<< (n % 10) + (m % 10) ; 
     
     return 0;
-}
+} 
