@@ -3,6 +3,7 @@ using namespace std;
 int main() {
     int x, y, z;
     cin>>x>>y>>z;
+    
     int smallest, largest;
     if(x<=y && x<=z){
         smallest = x;
