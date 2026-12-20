@@ -12,4 +12,4 @@ int main() {
     cout<< months <<"months"<<endl;
     cout<< days <<"days"<<endl;
     return 0;
-}
+} 
