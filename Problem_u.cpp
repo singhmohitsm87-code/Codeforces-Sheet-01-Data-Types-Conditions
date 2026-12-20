@@ -14,4 +14,4 @@ int main() {
         cout<<"float "<<a<<" "<<b;
     }
     return 0;
-}
+} 
