@@ -3,6 +3,7 @@ using namespace std;
 int main() {
     char N;
     cin>>N;
+    
     if (N >= 'a' && N <= 'z')
     {
        N = N - 32;
