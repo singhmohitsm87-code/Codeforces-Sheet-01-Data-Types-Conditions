@@ -48,6 +48,12 @@ Codeforces-Sheet-01/
 ├── Problem_r.cpp
 ├── Problem_s.cpp
 ├── Problem_t.cpp
+├── Problem_u.cpp
+├── Problem_v.cpp
+├── Problem_w.cpp
+├── Problem_x.cpp
+├── Problem_y.cpp
+├── Problem_z.cpp
 │
 └── README.md
 ```
@@ -67,8 +73,6 @@ Codeforces-Sheet-01/
 | Milestone | Status |
 |---|---|
 | Complete original Sheet 01 | ✅ Completed |
-| Upload first 20 solutions | ✅ Completed |
-| Upload remaining solutions | ⏳ Pending |
 
 ## 🎯 Long-Term Goal
 
